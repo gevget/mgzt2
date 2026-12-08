@@ -1,0 +1,23 @@
+.container { width: min(calc(100% - var(--page-margin) * 2), var(--container)); margin-inline: auto; }
+.grid { display: grid; grid-template-columns: repeat(var(--grid-cols), minmax(0, 1fr)); gap: var(--grid-gap); }
+.editorial-columns {
+  display: grid;
+  grid-template-areas: "main" "choice" "trends";
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--section-gap) var(--grid-gap);
+}
+.editorial-main { grid-area: main; min-width: 0; }
+.collection--choice { grid-area: choice; }
+.collection--trends { grid-area: trends; }
+@media (min-width: 768px) {
+  .editorial-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "main main" "choice trends"; }
+}
+@media (min-width: 1200px) {
+  .editorial-columns {
+    grid-template-columns: minmax(0, 1fr) minmax(0, calc((100% - var(--grid-gap)) / 2)) minmax(0, 1fr);
+    grid-template-areas: "choice main trends";
+    gap: var(--grid-gap);
+  }
+  .editorial-columns .collection--choice { border-inline-end: 1px solid var(--line); padding-inline-end: var(--space-5); }
+  .editorial-columns .collection--trends { border-inline-start: 1px solid var(--line); padding-inline-start: var(--space-5); }
+}

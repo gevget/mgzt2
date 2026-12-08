@@ -1,0 +1,10 @@
+/AGENTS.md
+/START-PROMPT.md
+/0[0-9]-*.md
+/10-client-traceability.md
+/assets/
+/source/
+/node_modules/
+/site/
+/.env
+/.env.*

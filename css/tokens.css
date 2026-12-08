@@ -1,0 +1,114 @@
+:root {
+  --brand-deep: #154734;
+  --brand-lime: #b5f238;
+  --surface: #fff;
+  --paper: #f4f6f2;
+  --ink: #111411;
+  --muted: #55645b;
+  --line: #dce2db;
+  --line-strong: #87968d;
+  --error: #852817;
+  --media-surface: #e1ebe4;
+  --font-display: "Inter Tight", Arial, sans-serif;
+  --font-ui: Inter, Arial, sans-serif;
+  --font-reading: Literata, Georgia, serif;
+  --text-body: 1.125rem;
+  --lh-body: 1.625rem;
+  --lh-reading: 1.8125rem;
+  --text-meta: .875rem;
+  --lh-meta: 1.25rem;
+  --text-kicker: .8125rem;
+  --lh-kicker: 1.125rem;
+  --feature: 2rem;
+  --feature-lh: 2.25rem;
+  --article-title: 2.125rem;
+  --article-title-lh: 2.5rem;
+  --page-title: 2rem;
+  --page-title-lh: 2.375rem;
+  --section-title: 1.75rem;
+  --section-title-lh: 2rem;
+  --headline-xl: 1.625rem;
+  --headline-xl-lh: 1.875rem;
+  --headline-lg: 1.375rem;
+  --headline-lg-lh: 1.6875rem;
+  --headline-md: 1.25rem;
+  --headline-md-lh: 1.5625rem;
+  --reading-h2: 1.5rem;
+  --reading-h2-lh: 1.875rem;
+  --quote: 1.375rem;
+  --quote-lh: 1.875rem;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-14: 3.5rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --page-margin: var(--space-4);
+  --grid-gap: var(--space-4);
+  --grid-cols: 4;
+  --section-gap: var(--space-8);
+  --container: 90rem;
+  --target: 2.75rem;
+  --reading-width: 44rem;
+  --motion-feedback: 150ms;
+}
+
+@media (max-width: 359px) {
+  :root { --page-margin: var(--space-3); }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page-margin: var(--space-6);
+    --grid-gap: var(--space-6);
+    --grid-cols: 8;
+    --section-gap: var(--space-10);
+    --feature: 2.5rem;
+    --feature-lh: 2.75rem;
+    --article-title: 2.625rem;
+    --article-title-lh: 3rem;
+    --page-title: 2.25rem;
+    --page-title-lh: 2.625rem;
+    --section-title: 1.875rem;
+    --section-title-lh: 2.25rem;
+    --headline-xl: 1.75rem;
+    --headline-xl-lh: 2rem;
+    --headline-lg: 1.5rem;
+    --headline-lg-lh: 1.8125rem;
+    --reading-h2: 1.75rem;
+    --reading-h2-lh: 2.125rem;
+    --quote: 1.5rem;
+    --quote-lh: 2rem;
+    --lh-reading: 1.875rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --page-margin: var(--space-8);
+    --grid-cols: 12;
+    --section-gap: var(--space-14);
+    --feature: 3rem;
+    --feature-lh: 3.25rem;
+    --article-title: 3rem;
+    --article-title-lh: 3.375rem;
+    --page-title: 2.75rem;
+    --page-title-lh: 3rem;
+    --section-title: 2.25rem;
+    --section-title-lh: 2.5rem;
+    --headline-xl: 2rem;
+    --headline-xl-lh: 2.25rem;
+    --quote: 1.625rem;
+    --quote-lh: 2.125rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  :root { --page-margin: var(--space-12); }
+}

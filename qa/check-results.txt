@@ -1,0 +1,28 @@
+Layout 320×780 ×3 pages
+Layout 390×844 ×3 pages
+Layout 768×1024 ×3 pages
+Layout 1024×850 ×3 pages
+Layout 1280×850 ×3 pages
+Layout 1440×900 ×3 pages
+Layout 1920×1080 ×3 pages
+F02, F04–F06: masthead, carousel, tags and target links
+F03, F07–F11: search, author, type, tag OR, intersection, dates
+F12–F17: sorting, view, limit, empty, new tab, Back and return-link scroll
+F18–F22: all 24 IDs, invalid ID, outline, progress, zoom, share, tags and related
+F23–F24: mobile drawer, staged filters, Escape, return focus and future panels
+F26–F27: missing media and safe URL/query handling
+F01, F25, F28: static routes, no JS fallback, no 404 or external runtime, local fonts
+axe WCAG checks: desktop/mobile ×3, zero reported violations
+Layout 390×844 ×3 pages
+Layout 1440×900 ×3 pages
+Cross-browser smoke: Firefox 159.0
+Layout 390×844 ×3 pages
+Layout 1440×900 ×3 pages
+Cross-browser smoke: WebKit 27.2
+Layout 390×844 ×3 pages
+Layout 1440×900 ×3 pages
+Cross-browser smoke: Edge 158.0.4370.61
+Layout 390×844 ×3 pages
+Layout 1440×900 ×3 pages
+Cross-browser smoke: Chrome 158.0.8127.108
+Chromium 159.0.8154.6

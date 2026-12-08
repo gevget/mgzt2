@@ -1,0 +1,11 @@
+body { font: 400 var(--text-body)/var(--lh-body) var(--font-ui); font-synthesis: none; }
+h1, h2, h3, h4 { font-family: var(--font-display); text-wrap: pretty; }
+h2 { font-size: var(--section-title); line-height: var(--section-title-lh); font-weight: 700; letter-spacing: -.025em; }
+h3 { font-size: var(--headline-lg); line-height: var(--headline-lg-lh); font-weight: 700; letter-spacing: -.012em; }
+h4 { font-size: var(--headline-md); line-height: var(--headline-md-lh); font-weight: 650; }
+.feature-title { font-size: var(--feature); line-height: var(--feature-lh); font-weight: 780; letter-spacing: -.035em; }
+.article-title { font-size: var(--article-title); line-height: var(--article-title-lh); font-weight: 750; letter-spacing: -.03em; }
+.page-title { font-size: var(--page-title); line-height: var(--page-title-lh); font-weight: 750; letter-spacing: -.03em; }
+.lead { font: 400 var(--text-body)/1.75rem var(--font-ui); }
+.micro, .meta { font-size: var(--text-meta); line-height: var(--lh-meta); color: var(--muted); }
+.kicker { font-size: var(--text-kicker); line-height: var(--lh-kicker); font-weight: 650; text-transform: uppercase; letter-spacing: .065em; }
